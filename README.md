@@ -19,10 +19,7 @@ This repository contains the answers to the questions related to the Rfam public
 
 ## Files:
 
-- `rfam_answers.zip`: A zip archive containing all the answers and SQL queries, organized by question.
 - `rfam_db_info.md`: Contains the connection details and main table information for the Rfam database.
 
-## How to use:
 
-Extract the `rfam_answers.zip` file to access the individual answer files and SQL queries.
 
